@@ -1,0 +1,13 @@
+receptor = receptor.pdbqt
+ligand = ligand.pdbqt
+
+center_x = -14.108
+center_y = -43.833
+center_z = 27.670
+size_x = 24
+size_y = 24
+size_z = 24
+
+exhaustiveness = 8
+seed = 2027
+out = 4EY7_E20_docked.pdbqt
